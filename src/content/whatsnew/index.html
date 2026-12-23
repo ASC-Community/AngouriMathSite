@@ -34,7 +34,49 @@ THIS IS A TEMPLATE {
 
 -->
 
-<details open><summary><strong>2.10.0</strong></summary>
+<details open><summary><strong>2.11.0</strong></summary>
+<p>
+    A release about wrong answers. Most of its work went into asking 2.10.0 generated questions, judging the
+    answers with mpmath, and fixing those that were not right: an integral with a value across a pole, a root
+    where part of the equation has no value, a limit of 0 where it is infinite. Where the right answer cannot
+    be found, the expression is left as it was written.
+</p>
+<p>
+    Each line below was answered differently by 2.10.0. The first integral was <code>-ln(cos(400))</code>, though
+    the tangent has poles in the range; the second was <code>2</code>; the third had no condition; the equation was
+    <code>{ -1 }</code>; the limit was <code>0</code>; and the inequality threw an exception:
+</p>
+<!-- amcheck:cs -->
+<pre><code>using AngouriMath.Extensions;
+
+Console.WriteLine("integral(tan(x), x, 0, 400)".ToEntity().Simplify());
+Console.WriteLine("integral(sqrt((x - 1)^2) + 1, x, 0, 2)".ToEntity().Simplify());
+Console.WriteLine("integral(1/(x - a)^2, x, 0, 1)".ToEntity().Simplify());
+Console.WriteLine("x + erf(20) = 0".Solve("x"));
+Console.WriteLine("integral(e^(x t), t, 0, 1)".ToEntity().Limit("x", "+oo"));
+Console.WriteLine("abs(x) &lt; 2".Solve("x"));</code></pre>
+<p>Prints:</p>
+<pre><code class="language-plaintext">NaN
+3
+(-1) / (a * (1 - a)) provided a &lt;= 0 or a >= 1
+{ -erf(20) }
++oo
+(-2; 2)</code></pre>
+<p>
+    <b>Every input whose result is now different is listed, with both values and why, in
+    <a href="https://github.com/asc-community/AngouriMath/blob/v2.11.0/BREAKING-CHANGES.md#2110--since-2100">BREAKING-CHANGES.md</a>
+    under <code>2.11.0 — since 2.10.0</code>. Read that before upgrading.</b>
+    It holds about 300 entries, nearly all of them silent. The ones to read first: more answers have a condition, so
+    code that matches the form of an answer meets <code>provided</code>; with <code>MathS.Settings.Codomain</code> set
+    to <code>Domain.Real</code>, <code>x^3 = 8</code> is <code>{ 2 }</code> alone; more limits and integrals are left as
+    written; and <code>arccos(-2)</code> has the other sign of imaginary part, as in SymPy and mpmath.
+    Assembly version stays <code>2.0.0.0</code>, and the public surface gains one property, so code that compiled
+    against 2.10.0 still compiles; but answers change, so this is not a drop-in replacement for 2.10.0.
+    The full notes are on <a href="https://github.com/asc-community/AngouriMath/releases/tag/v2.11.0">the 2.11.0 release</a>.
+</p>
+</details>
+
+<details><summary><strong>2.10.0</strong></summary>
 <p>
     A release about matrices next to names, and answers that come back. Most of what it fixes was found by
     writing the code a user writes: compiling <code>dot(x * [1, 2], [3, 4])</code> for a plot, inverting
