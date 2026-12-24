@@ -34,7 +34,22 @@ THIS IS A TEMPLATE {
 
 -->
 
-<details open><summary><strong>2.11.0</strong></summary>
+<details open><summary><strong>2.11.1</strong></summary>
+<p>
+    One fix, for WebAssembly. In 2.11.0 the imaginary unit <code>i</code> was read as <code>0</code> there, so
+    answers that need it were wrong: <code>i^2</code> evaluated to <code>0</code>, <code>(-8)^(1/3)</code> to
+    <code>2</code>, and <code>sin(x) + cos(x) = 1</code> had no solutions. If you use 2.11.0 in the browser, with
+    Blazor for example, please update.
+</p>
+<p>
+    On .NET for the desktop and for servers no answer changes. Other runtimes based on Mono, such as Unity or .NET
+    for Android and iOS, may have had the bug too; they were not tested. A set of 88 checks now also runs in
+    WebAssembly on every change. The full notes are on
+    <a href="https://github.com/asc-community/AngouriMath/releases/tag/v2.11.1">the 2.11.1 release</a>.
+</p>
+</details>
+
+<details><summary><strong>2.11.0</strong></summary>
 <p>
     A release about wrong answers. Most of its work went into asking 2.10.0 generated questions, judging the
     answers with mpmath, and fixing those that were not right: an integral with a value across a pole, a root
