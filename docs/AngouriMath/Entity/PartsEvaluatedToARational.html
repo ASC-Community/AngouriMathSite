@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="AngouriMath, an open-source symbolic algebra library for .NET: solve equations and systems, simplify, differentiate, integrate, take limits, and compile expressions.">
+    <title>AngouriMath | docs/AngouriMath/Entity/PartsEvaluatedToARational</title>    
+    <link rel="shortcut icon" href="/img/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="../../../styles.css">
+    <link rel="stylesheet" href="../../../themes.css">
+    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Overpass+Mono">
+    
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+<script src="https://buttons.github.io/buttons.js"></script>
+
+<script src="https://code.iconify.design/1/1.0.7/iconify.min.js"></script>
+
+<link rel="stylesheet"
+      href="https://unpkg.com/@highlightjs/cdn-assets@11.6.0/styles/rainbow.min.css">
+<script src="https://unpkg.com/@highlightjs/cdn-assets@11.6.0/highlight.min.js"></script>
+<script>hljs.highlightAll();</script>
+
+</head>
+
+<body>
+
+
+<nav class="nav-left pc" aria-label="Site">
+<div class="centered nav-top">
+<div>
+
+<div class="centered">
+    <img class="logo pc" src="../../../img/icon_cropped.png" width="120" height="120" alt=""/>
+</div>
+
+<h3>AngouriMath</h3>
+<p class="slogan pc">Symbolics for .NET</p>
+</div>
+<br>
+</div>
+
+<h4 class="toc-heading">Table of contents</h4>
+<ul class='table-of-contents'>
+    <li><!--active_-->          <span aria-hidden="true" class="iconify" data-icon="octicon:home-16" data-inline="true"></span><a href="../../../" title="Main page with all key points">Home page</a>                                              </li>
+    <li><!--active_quickstart--><span aria-hidden="true" class="iconify" data-icon="octicon:zap-16" data-inline="true"></span><a href="../../../quickstart">Quick start</a>                                                    </li>
+    <li><!--active_wiki-->      <span aria-hidden="true" class="iconify" data-icon="octicon:book-16" data-inline="true"></span><a href="../../../wiki">Wiki</a>                                                               </li>
+    <li class="active-link">      <span aria-hidden="true" class="iconify" data-icon="octicon:database-16" data-inline="true"></span><a href="../../../docs/namespaces.html">Almanac</a>                                                    </li>
+    <li><!--active_research-->         <span aria-hidden="true" class="iconify" data-icon="octicon:beaker-16" data-inline="true"></span><a href="../../../research">Research</a>
+    <li><!--active_whatsnew-->  <span aria-hidden="true" class="iconify" data-icon="octicon:flame-16" data-inline="true"></span><a href="../../../whatsnew">What's new</a>                                                    </li>
+    <li><!--active_demo-->      <span aria-hidden="true" class="iconify" data-icon="octicon:code-review-16" data-inline="true"></span><a class="try-live" href="../../../live/" title="AngouriMath in your browser, nothing to install">Try it live</a>                                                               </li>
+    <li><span aria-hidden="true" class="iconify" data-icon="octicon:mark-github-16" data-inline="true"></span><a href="https://github.com/asc-community/AngouriMath" target="_blank">GitHub</a>     </li>
+    <li><span aria-hidden="true" class="iconify" data-icon="octicon:bug-16" data-inline="true"></span><a href="https://github.com/asc-community/AngouriMath/issues/new/choose" target="_blank">Report a bug</a></li>
+    <li><span aria-hidden="true" class="iconify" data-icon="octicon:comment-discussion-16" data-inline="true"></span><a href="../../../#contacts">Contacts</a>    </li>
+</ul>
+
+</nav>
+
+<div class="main">
+<div class="head-of-page">
+
+<!--Head of page for mobiles-->
+<div class="centered phone">
+<img class="logo" src="../../../img/icon_cropped.png" width="100" alt=""/>
+<h2>AngouriMath</h2>
+<p><a class="try-live" href="../../../live/">Try it live</a></p>
+</div>
+<!--End-->
+
+<!--For mobiles-->
+<details class="phone"><summary>Navigation</summary>
+<div class="centered link-block-mob">
+<a href="../../../">Home</a>
+<a href="../../../quickstart">Quick start</a>
+<a href="../../../wiki">Wiki</a>
+<a href="../../../docs/namespaces.html">Almanac</a>
+<a href="../../../research">Research</a>
+<a href="../../../whatsnew">What's new</a>
+<a class="try-live" href="../../../live/">Try it live</a>
+<a href="../../../why">Use</a>
+<a href="https://angouri.org" target="_blank">Angouri.org</a>
+<a href="https://github.com/asc-community/AngouriMath" target="_blank">GitHub</a>
+<a href="https://github.com/asc-community/AngouriMath/issues/new/choose" target="_blank">Report a bug</a>
+<a href="../../../#contacts">Contacts</a>
+</div>
+</details>
+<!--End-->
+
+</div>
+
+<!--Top end-->
+
+<p class="yadg-p "><a href="../../AngouriMath/Entity.html">&#8592; Back to list of members</a></p><p class="yadg-p "><p class="yadg-p "><h1 class="yadg-h1 ">PartsEvaluatedToARational&#8203;(AngouriMath.&#8203;Entity,&#8203;AngouriMath.&#8203;Numerics.&#8203;PreciseEvaluation,&#8203;System.&#8203;Int32,&#8203;System.&#8203;Double,&#8203;System.&#8203;Double@,&#8203;System.&#8203;Double@)</h1><p class="yadg-p "><span class="iconify" data-icon="octicon:diamond-16"></span>&nbsp;Method (no overloads)</p></p><p class="yadg-p "><p class="yadg-p "><strong class="yadg-strong ">Summary</strong></p><div class='yadg-summary'>            Reads the parts of <text class="yadg-text cw">expr</text> other than itself that evaluate to a rational, by their enclosures in<br>            <text class="yadg-text cw">evaluation</text>, in <text class="yadg-text cw">digits</text> digits: <text class="yadg-text cw">apart</text> becomes the most<br>            digits, relative to the larger of 1 and the rational, at which one is shown apart from its rational, a value only<br>            rounding made, and <text class="yadg-text cw">unresolved</text> the most digits one that holds its rational falls short of<br>            <text class="yadg-text cw">resolve</text> by. False where one is apart from its rational by more than the rounding onto a<br>            rational reaches, <a href="../../AngouriMath.MathS/Settings/DowncastingTolerance.html">DowncastingTolerance</a>: its value was lost to a cancellation past<br>            the working digits, and how far the whole is from what was computed from it is not read from any part.<br>            </div><p class="yadg-p "><strong class="yadg-strong ">Remarks</strong></p><div class='yadg-remarks'>            The digits <a href="../../AngouriMath/Entity/DigitsToResolve.html">DigitsToResolve(AngouriMath.Entity)</a> asks for are gauged by the sizes of the parts' values, and a value is no<br>            nearer a rational than they make it only where it moves as fast as its parts do. A function flat at a point<br>            squares the distance of its argument from it, and the argument's distance was not read at all where the argument<br>            evaluated to a rational: <c>sinh(1/10^300) 10^300 - 1</c> evaluates to 0 and is <c>1.7 10^(-601)</c>, and<br>            <c>cos</c> of it, <c>1 - 1.4 10^(-1202)</c>, was enclosed to seven hundred digits, held 1 and was simplified to<br>            1; so were <c>cosh</c> of it, <c>e</c> to it less it, and the sine of a quarter turn more. The argument's own<br>            enclosure in those digits held 0 as well, having lost three hundred of them, and a part's enclosure is evidence<br>            only where it is as narrow as the whole's has to be. The whole's is now asked to be narrow to four times the<br>            digits of a part's distance, which a function flat to the fourth order takes: <c>t - sin(t)</c> is flat to the<br>            third, and <c>cos(t) - 1 + t^2/2</c> to the fourth, which <c>Simplify</c> writes with <c>t^2/2</c> multiplied<br>            out, so that no part of it is <c>t^2/2</c>. One flat to a higher order mostly has a part of its own evaluated to<br>            a rational the further distance is read from, as <c>cos(t) cosh(t)</c> has <c>cos(t)</c>. And a part far from the<br>            rational it evaluated to is read as no evidence at all: <c>10^300/2 (e^t - e^(-t))</c> at <c>t = 10^(-300)</c> is<br>            1 and evaluates to 0, the difference having been rounded onto 0, and <c>cos(1) cos(a) + sin(1) sin(a)</c> of<br>            it, which is how <c>Simplify</c> writes <c>cos(a - 1)</c>, is as near 1 as <c>cos</c> of the residual.<br>            https://github.com/asc-community/AngouriMath/issues/3051<br>            </div></p></p>
+<!--Bottom begin-->
+
+<br><br><br><br>
+<br><br><br><br>
+<br><br><br><br>
+<br><br><br><br>
+<br><br><br><br>
+<br><br><br><br>
+<a href="https://angouri.org">Angouri</a> © 2019-2026 &middot; 
+<a href="https://github.com/asc-community/AngouriMath">Project's repo</a> &middot; 
+<a href="https://github.com/asc-community/AngouriMathSite">Site's repo</a> &middot; 
+<a href="https://iconify.design/icon-sets/octicon/" target="_blank">Octicons</a> &middot; 
+<a href="https://github.com/asc-community/AngouriMathSite#transparency">Transparency</a> &middot; 
+7323 pages online
+</div>
+</body>
+
+
+
+
+</html>

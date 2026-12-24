@@ -124,11 +124,11 @@ Console.WriteLine(expr.Solve(&quot;x&quot;));
 <pre><code>{ 2 }
 </code></pre>
 <p>Adding another condition:</p>
-<pre><code>Entity expr = &quot;x4 = 16 and x in RR and x &gt; 0 or x^a = 6&quot;;
+<pre><code>Entity expr = &quot;x4 = 16 and x in RR and x &gt; 0 or x^2 = 6&quot;;
 Console.WriteLine(expr.Solve(&quot;x&quot;));
 </code></pre>
 <p>Output:</p>
-<pre><code>{ 2, 6 ^ (1 / a) }
+<pre><code>{ 2, sqrt(6), -sqrt(6) }
 </code></pre>
 <p>Example with inequalities:</p>
 <pre><code>Entity expr = &quot;2x2 - 3 &gt; 0 and x &gt; 0&quot;;
@@ -221,7 +221,7 @@ entry on its own does work, so read the entries out and simplify each.</p>
 <a href="https://github.com/asc-community/AngouriMathSite">Site's repo</a> &middot; 
 <a href="https://iconify.design/icon-sets/octicon/" target="_blank">Octicons</a> &middot; 
 <a href="https://github.com/asc-community/AngouriMathSite#transparency">Transparency</a> &middot; 
-6091 pages online
+7323 pages online
 </div>
 </body>
 

@@ -90,7 +90,7 @@
 
 <!--Top end-->
 
-<p class="yadg-p "><a href="../../AngouriMath.Functions/MonomialProduct.html">&#8592; Back to list of members</a></p><p class="yadg-p "><p class="yadg-p "><h1 class="yadg-h1 ">OfAPower&#8203;(AngouriMath.&#8203;Entity,&#8203;AngouriMath.&#8203;Entity,&#8203;AngouriMath.&#8203;Entity,&#8203;AngouriMath.&#8203;Entity)</h1><p class="yadg-p "><span class="iconify" data-icon="octicon:diamond-16"></span>&nbsp;Method (no overloads)</p></p><p class="yadg-p "><p class="yadg-p "><strong class="yadg-strong ">Summary</strong></p><div class='yadg-summary'><c>product(c^(p(k)), k, a, b)</c> is <c>c^(sum(p(k), k, a, b))</c> for a base free of the<br>            index, where that sum closes: the factors are powers of one base, whose exponents add,<br>            <c>c^s c^t = c^(s + t)</c> -- on the principal branch as well, each power being<br>            <c>e^(s ln c)</c> with the one <c>ln c</c>. Prob 1.3.12 of Sullivan and Mackey:<br>            <c>product(2^k, k, 0, n - 1)</c> is <c>2^(n (n - 1)/2)</c>. An empty range sums to zero,<br>            and <c>c^0</c> is the empty product's <c>1</c>.<br>            https://github.com/asc-community/AngouriMath/issues/1409<br>            </div></p></p>
+<p class="yadg-p "><a href="../../AngouriMath.Functions/MonomialProduct.html">&#8592; Back to list of members</a></p><p class="yadg-p "><p class="yadg-p "><h1 class="yadg-h1 ">OfAPower&#8203;(AngouriMath.&#8203;Entity,&#8203;AngouriMath.&#8203;Entity,&#8203;AngouriMath.&#8203;Entity,&#8203;AngouriMath.&#8203;Entity)</h1><p class="yadg-p "><span class="iconify" data-icon="octicon:diamond-16"></span>&nbsp;Method (no overloads)</p></p><p class="yadg-p "><p class="yadg-p "><strong class="yadg-strong ">Summary</strong></p><div class='yadg-summary'><c>product(c^(p(k)), k, a, b)</c> is <c>c^(sum(p(k), k, a, b))</c> for a base free of the<br>            index, where that sum closes: the factors are powers of one base, whose exponents add,<br>            <c>c^s c^t = c^(s + t)</c> -- on the principal branch as well, each power being<br>            <c>e^(s ln c)</c> with the one <c>ln c</c>. Prob 1.3.12 of Sullivan and Mackey:<br>            <c>product(2^k, k, 0, n - 1)</c> is <c>2^(n (n - 1)/2)</c>. An empty range sums to zero,<br>            and <c>c^0</c> is the empty product's <c>1</c>. A base that may be zero is not where a<br>            factor's exponent is not positive, <c>0^0</c> and <c>0^(-1)</c> having no value, though the<br>            exponents may add to a positive one: <c>product(x^(k - 2), k, 0, 5)</c> has a factor<br>            <c>x^(-2)</c> and is <c>x^3</c>. https://github.com/asc-community/AngouriMath/issues/3072<br>            https://github.com/asc-community/AngouriMath/issues/1409<br>            </div></p></p>
 <!--Bottom begin-->
 
 <br><br><br><br>
@@ -104,7 +104,7 @@
 <a href="https://github.com/asc-community/AngouriMathSite">Site's repo</a> &middot; 
 <a href="https://iconify.design/icon-sets/octicon/" target="_blank">Octicons</a> &middot; 
 <a href="https://github.com/asc-community/AngouriMathSite#transparency">Transparency</a> &middot; 
-6091 pages online
+7323 pages online
 </div>
 </body>
 

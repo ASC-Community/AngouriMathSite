@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="AngouriMath, an open-source symbolic algebra library for .NET: solve equations and systems, simplify, differentiate, integrate, take limits, and compile expressions.">
+    <title>AngouriMath | docs/AngouriMath.Functions/TreeAnalyzer/HowItMeetsItsCut</title>    
+    <link rel="shortcut icon" href="/img/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="../../../styles.css">
+    <link rel="stylesheet" href="../../../themes.css">
+    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Overpass+Mono">
+    
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+<script src="https://buttons.github.io/buttons.js"></script>
+
+<script src="https://code.iconify.design/1/1.0.7/iconify.min.js"></script>
+
+<link rel="stylesheet"
+      href="https://unpkg.com/@highlightjs/cdn-assets@11.6.0/styles/rainbow.min.css">
+<script src="https://unpkg.com/@highlightjs/cdn-assets@11.6.0/highlight.min.js"></script>
+<script>hljs.highlightAll();</script>
+
+</head>
+
+<body>
+
+
+<nav class="nav-left pc" aria-label="Site">
+<div class="centered nav-top">
+<div>
+
+<div class="centered">
+    <img class="logo pc" src="../../../img/icon_cropped.png" width="120" height="120" alt=""/>
+</div>
+
+<h3>AngouriMath</h3>
+<p class="slogan pc">Symbolics for .NET</p>
+</div>
+<br>
+</div>
+
+<h4 class="toc-heading">Table of contents</h4>
+<ul class='table-of-contents'>
+    <li><!--active_-->          <span aria-hidden="true" class="iconify" data-icon="octicon:home-16" data-inline="true"></span><a href="../../../" title="Main page with all key points">Home page</a>                                              </li>
+    <li><!--active_quickstart--><span aria-hidden="true" class="iconify" data-icon="octicon:zap-16" data-inline="true"></span><a href="../../../quickstart">Quick start</a>                                                    </li>
+    <li><!--active_wiki-->      <span aria-hidden="true" class="iconify" data-icon="octicon:book-16" data-inline="true"></span><a href="../../../wiki">Wiki</a>                                                               </li>
+    <li class="active-link">      <span aria-hidden="true" class="iconify" data-icon="octicon:database-16" data-inline="true"></span><a href="../../../docs/namespaces.html">Almanac</a>                                                    </li>
+    <li><!--active_research-->         <span aria-hidden="true" class="iconify" data-icon="octicon:beaker-16" data-inline="true"></span><a href="../../../research">Research</a>
+    <li><!--active_whatsnew-->  <span aria-hidden="true" class="iconify" data-icon="octicon:flame-16" data-inline="true"></span><a href="../../../whatsnew">What's new</a>                                                    </li>
+    <li><!--active_demo-->      <span aria-hidden="true" class="iconify" data-icon="octicon:code-review-16" data-inline="true"></span><a class="try-live" href="../../../live/" title="AngouriMath in your browser, nothing to install">Try it live</a>                                                               </li>
+    <li><span aria-hidden="true" class="iconify" data-icon="octicon:mark-github-16" data-inline="true"></span><a href="https://github.com/asc-community/AngouriMath" target="_blank">GitHub</a>     </li>
+    <li><span aria-hidden="true" class="iconify" data-icon="octicon:bug-16" data-inline="true"></span><a href="https://github.com/asc-community/AngouriMath/issues/new/choose" target="_blank">Report a bug</a></li>
+    <li><span aria-hidden="true" class="iconify" data-icon="octicon:comment-discussion-16" data-inline="true"></span><a href="../../../#contacts">Contacts</a>    </li>
+</ul>
+
+</nav>
+
+<div class="main">
+<div class="head-of-page">
+
+<!--Head of page for mobiles-->
+<div class="centered phone">
+<img class="logo" src="../../../img/icon_cropped.png" width="100" alt=""/>
+<h2>AngouriMath</h2>
+<p><a class="try-live" href="../../../live/">Try it live</a></p>
+</div>
+<!--End-->
+
+<!--For mobiles-->
+<details class="phone"><summary>Navigation</summary>
+<div class="centered link-block-mob">
+<a href="../../../">Home</a>
+<a href="../../../quickstart">Quick start</a>
+<a href="../../../wiki">Wiki</a>
+<a href="../../../docs/namespaces.html">Almanac</a>
+<a href="../../../research">Research</a>
+<a href="../../../whatsnew">What's new</a>
+<a class="try-live" href="../../../live/">Try it live</a>
+<a href="../../../why">Use</a>
+<a href="https://angouri.org" target="_blank">Angouri.org</a>
+<a href="https://github.com/asc-community/AngouriMath" target="_blank">GitHub</a>
+<a href="https://github.com/asc-community/AngouriMath/issues/new/choose" target="_blank">Report a bug</a>
+<a href="../../../#contacts">Contacts</a>
+</div>
+</details>
+<!--End-->
+
+</div>
+
+<!--Top end-->
+
+<p class="yadg-p "><a href="../../AngouriMath.Functions/TreeAnalyzer.html">&#8592; Back to list of members</a></p><p class="yadg-p "><p class="yadg-p "><h1 class="yadg-h1 ">HowItMeetsItsCut&#8203;(AngouriMath.&#8203;Entity,&#8203;AngouriMath.&#8203;Entity.&#8203;Variable,&#8203;AngouriMath.&#8203;Entity,&#8203;System.&#8203;Int32@)</h1><p class="yadg-p "><span class="iconify" data-icon="octicon:diamond-16"></span>&nbsp;Method (no overloads)</p></p><p class="yadg-p "><p class="yadg-p "><strong class="yadg-strong ">Summary</strong></p><div class='yadg-summary'>            How the arguments of <text class="yadg-text cw">node</text>, a function with a branch cut, meet the cut<br>            at <text class="yadg-text cw">point</text> of the real line of <text class="yadg-text cw">x</text>. A function jumps<br>            where its argument crosses its cut, and the chain rule writes the derivative of the<br>            branch it takes at the point, which is one side's: <c>arctan(ln(x))</c> at -1, where<br>            <c>ln(x) = i pi</c> crosses the imaginary axis above <c>i</c>, is<br>            <c>1.5708 + 0.3298 i</c> there and on the left and <c>-1.5708 + 0.3298 i</c> on the right,<br>            and the rule gave the left side's derivative, <c>0.1127</c>.<br>            </div><p class="yadg-p "><strong class="yadg-strong ">Remarks</strong></p><div class='yadg-remarks'><para>            Along the cut, where the argument stays on the line the cut is on for an open set<br>            around the point -- real for a cut along the reals, <c>x^2 + 2</c> under arcsin,<br>            imaginary for one along the imaginary axis, <c>i x</c> under arctan -- the function<br>            takes one branch throughout. Otherwise the coordinate normal to the cut, the argument's<br>            imaginary part for a cut along the reals and its real part for one along the imaginary<br>            axis, says how: it crosses where its derivative is not 0, and touches from one side<br>            where its derivative is 0 and its second derivative is not. <c>ln(i x^2 - 2)</c> has<br>            imaginary part <c>x^2</c>, which touches the negative reals from above at 0, the side<br>            <c>ln(-2) = ln(2) + i pi</c> is taken from, so it is one branch there;<br>            <c>ln(-i x^2 - 2)</c> touches from below, and takes the other branch on both sides.<br>            </para><para>            The sides, measured on this library by evaluating on the cut and beside it: from above<br>            for the logarithm, a power, Ci and Chi -- <c>ln(-2) = 0.6931 + 3.1416 i</c>; from below<br>            past 1 and from above past -1 for arcsin and arccos -- <c>arcsin(2) = 1.5708 - 1.3170 i</c>,<br>            <c>arcsin(-2) = -1.5708 + 1.3170 i</c>; from above on (0, 1) and below on (-1, 0) for<br>            arcsec and arccsc -- <c>arcsec(1/2) = 1.3170 i</c>, <c>arcsec(-1/2) = 3.1416 - 1.3170 i</c>;<br>            from the right above <c>i</c> and the left below <c>-i</c> for arctan --<br>            <c>arctan(2 i) = 1.5708 + 0.5493 i</c>; from the left on <c>(0, i)</c> and the right on<br>            <c>[0, -i)</c> for arccot, which is <c>pi/2</c> at 0; from above on the negative reals for<br>            li, which is <c>Ei(ln t)</c> -- <c>li(-2) = 0.0355 + 3.7352 i</c>, and<br>            <c>0.0355 - 3.7352 i</c> just below -- and for the principal branch of LambertW on<br>            <c>(-oo, -1/e)</c> -- <c>W(-1) = -0.3181 + 1.3372 i</c>, and <c>-0.3181 - 1.3372 i</c> just<br>            below. A real root of a negative base, <c>(-8)^(1/3) = -2</c>, Ei, real on the negative<br>            reals, and li on <c>(0, 1)</c>, real there -- <c>li(1/2) = -0.3787</c>, and<br>            <c>-0.3787 + 3.1416 i</c> just above -- take neither side. The other branches of<br>            LambertW have their cut on the negative reals and take the value from above too:<br>            <c>W_(-1)(-1/10) = -3.5772</c>, and <c>-4.4491 - 7.3071 i</c> just below; their far side<br>            is the next branch down: see <a href="../../AngouriMath.Functions/TreeAnalyzer/TheOtherBranch.html">TheOtherBranch(AngouriMath.Entity,AngouriMath.Entity.Variable,AngouriMath.Entity)</a>.<br>            </para><para>            An argument with a name other than <text class="yadg-text cw">x</text> in it is read as it is where the<br>            name does not decide whether it is on the cut or how it moves, and otherwise is not<br>            decided, unless the argument is on the cut only where the names keep it moving along<br>            it: see <a href="../../AngouriMath.Functions/TreeAnalyzer/TheNamesKeepItAlongItsCut.html">TheNamesKeepItAlongItsCut(AngouriMath.Entity,AngouriMath.Entity,AngouriMath.Entity.Variable,AngouriMath.Entity,System.Boolean)</a>. A name known real, under a<br>            <c>provided</c>, is real.<br>            </para><para>            Where it crosses, <text class="yadg-text cw">valueSide</text> says on which side of the point the<br>            function takes the value it has there: 1 to the right, -1 to the left, 0 where that<br>            is not decided or the function takes neither side.<br>            </para><a href="https://github.com/asc-community/AngouriMath/issues/2819">#2819</a></div></p></p>
+<!--Bottom begin-->
+
+<br><br><br><br>
+<br><br><br><br>
+<br><br><br><br>
+<br><br><br><br>
+<br><br><br><br>
+<br><br><br><br>
+<a href="https://angouri.org">Angouri</a> © 2019-2026 &middot; 
+<a href="https://github.com/asc-community/AngouriMath">Project's repo</a> &middot; 
+<a href="https://github.com/asc-community/AngouriMathSite">Site's repo</a> &middot; 
+<a href="https://iconify.design/icon-sets/octicon/" target="_blank">Octicons</a> &middot; 
+<a href="https://github.com/asc-community/AngouriMathSite#transparency">Transparency</a> &middot; 
+7323 pages online
+</div>
+</body>
+
+
+
+
+</html>

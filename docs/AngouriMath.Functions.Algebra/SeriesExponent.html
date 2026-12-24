@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="AngouriMath, an open-source symbolic algebra library for .NET: solve equations and systems, simplify, differentiate, integrate, take limits, and compile expressions.">
+    <title>AngouriMath | docs/AngouriMath.Functions.Algebra/SeriesExponent</title>    
+    <link rel="shortcut icon" href="/img/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="../../styles.css">
+    <link rel="stylesheet" href="../../themes.css">
+    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Overpass+Mono">
+    
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+<script src="https://buttons.github.io/buttons.js"></script>
+
+<script src="https://code.iconify.design/1/1.0.7/iconify.min.js"></script>
+
+<link rel="stylesheet"
+      href="https://unpkg.com/@highlightjs/cdn-assets@11.6.0/styles/rainbow.min.css">
+<script src="https://unpkg.com/@highlightjs/cdn-assets@11.6.0/highlight.min.js"></script>
+<script>hljs.highlightAll();</script>
+
+</head>
+
+<body>
+
+
+<nav class="nav-left pc" aria-label="Site">
+<div class="centered nav-top">
+<div>
+
+<div class="centered">
+    <img class="logo pc" src="../../img/icon_cropped.png" width="120" height="120" alt=""/>
+</div>
+
+<h3>AngouriMath</h3>
+<p class="slogan pc">Symbolics for .NET</p>
+</div>
+<br>
+</div>
+
+<h4 class="toc-heading">Table of contents</h4>
+<ul class='table-of-contents'>
+    <li><!--active_-->          <span aria-hidden="true" class="iconify" data-icon="octicon:home-16" data-inline="true"></span><a href="../../" title="Main page with all key points">Home page</a>                                              </li>
+    <li><!--active_quickstart--><span aria-hidden="true" class="iconify" data-icon="octicon:zap-16" data-inline="true"></span><a href="../../quickstart">Quick start</a>                                                    </li>
+    <li><!--active_wiki-->      <span aria-hidden="true" class="iconify" data-icon="octicon:book-16" data-inline="true"></span><a href="../../wiki">Wiki</a>                                                               </li>
+    <li class="active-link">      <span aria-hidden="true" class="iconify" data-icon="octicon:database-16" data-inline="true"></span><a href="../../docs/namespaces.html">Almanac</a>                                                    </li>
+    <li><!--active_research-->         <span aria-hidden="true" class="iconify" data-icon="octicon:beaker-16" data-inline="true"></span><a href="../../research">Research</a>
+    <li><!--active_whatsnew-->  <span aria-hidden="true" class="iconify" data-icon="octicon:flame-16" data-inline="true"></span><a href="../../whatsnew">What's new</a>                                                    </li>
+    <li><!--active_demo-->      <span aria-hidden="true" class="iconify" data-icon="octicon:code-review-16" data-inline="true"></span><a class="try-live" href="../../live/" title="AngouriMath in your browser, nothing to install">Try it live</a>                                                               </li>
+    <li><span aria-hidden="true" class="iconify" data-icon="octicon:mark-github-16" data-inline="true"></span><a href="https://github.com/asc-community/AngouriMath" target="_blank">GitHub</a>     </li>
+    <li><span aria-hidden="true" class="iconify" data-icon="octicon:bug-16" data-inline="true"></span><a href="https://github.com/asc-community/AngouriMath/issues/new/choose" target="_blank">Report a bug</a></li>
+    <li><span aria-hidden="true" class="iconify" data-icon="octicon:comment-discussion-16" data-inline="true"></span><a href="../../#contacts">Contacts</a>    </li>
+</ul>
+
+</nav>
+
+<div class="main">
+<div class="head-of-page">
+
+<!--Head of page for mobiles-->
+<div class="centered phone">
+<img class="logo" src="../../img/icon_cropped.png" width="100" alt=""/>
+<h2>AngouriMath</h2>
+<p><a class="try-live" href="../../live/">Try it live</a></p>
+</div>
+<!--End-->
+
+<!--For mobiles-->
+<details class="phone"><summary>Navigation</summary>
+<div class="centered link-block-mob">
+<a href="../../">Home</a>
+<a href="../../quickstart">Quick start</a>
+<a href="../../wiki">Wiki</a>
+<a href="../../docs/namespaces.html">Almanac</a>
+<a href="../../research">Research</a>
+<a href="../../whatsnew">What's new</a>
+<a class="try-live" href="../../live/">Try it live</a>
+<a href="../../why">Use</a>
+<a href="https://angouri.org" target="_blank">Angouri.org</a>
+<a href="https://github.com/asc-community/AngouriMath" target="_blank">GitHub</a>
+<a href="https://github.com/asc-community/AngouriMath/issues/new/choose" target="_blank">Report a bug</a>
+<a href="../../#contacts">Contacts</a>
+</div>
+</details>
+<!--End-->
+
+</div>
+
+<!--Top end-->
+
+<h2 class="yadg-h2 centered">SeriesExponent</h2><hr/><p class="yadg-p "><a href="../AngouriMath.Functions.Algebra.html">&#8592; Back to list of classes</a></p><h2 class="yadg-h2 ">Description</h2><p class="yadg-p "><strong class="yadg-strong ">Summary</strong></p><div class='yadg-summary'>            An exponent of <c>w</c> in an <a href="../AngouriMath.Functions.Algebra/AsymptoticSeries.html">AsymptoticSeries</a>: a rational number plus<br>            rational multiples of irrational real constants.<br>            </div><p class="yadg-p "><strong class="yadg-strong ">Remarks</strong></p><div class='yadg-remarks'><para>            Gruntz's algorithm writes every member of the mrv set as a power of one of them, and<br>            that power is whatever constant the ratio of their logarithms tends to. Usually it is<br>            rational. It is not for <c>2^x</c> and <c>3^x</c>: written in <c>w = 2^(-x)</c>,<br>            <c>3^x</c> is <c>w^(-ln(3)/ln(2))</c>. Gruntz's thesis allows any real constant there.<br>            With rational exponents only, the series could not be built, and limits such as<br>            <c>(3^x + 2^x)^(1/x)</c> went unanswered.<br>            https://github.com/asc-community/AngouriMath/issues/2597<br>            </para><para>            Exponents that come out of the same constants are added and compared term by term, so<br>            two terms at the same power merge exactly and can cancel. Two exponents written over<br>            different constants are compared by value. Constants can depend on each other<br>            rationally (<c>ln(6)/ln(2)</c> is <c>1 + ln(3)/ln(2)</c>). Then two exponents can be<br>            equal while written differently, and their terms would not merge. A comparison whose<br>            values cannot be told apart therefore sets <a href="../AngouriMath.Functions.Algebra/SeriesExponent/Undecided.html">Undecided</a>, and the caller<br>            declines rather than read a leading term that might have cancelled.<br>            </para></div><h2 class="yadg-h2 ">Members</h2><p class="yadg-p "><ul class="yadg-ul "><li class="yadg-li yadg-member yadg-list"><p class="yadg-p "><a href="./SeriesExponent/irrational.html"><h3 class="yadg-h3 ">irrational</h3></a>Field</p></li><li class="yadg-li yadg-member yadg-list"><p class="yadg-p "><a href="./SeriesExponent/Of.html"><h3 class="yadg-h3 ">Of&#8203;(AngouriMath.&#8203;Entity)</h3></a>Method</p></li><li class="yadg-li yadg-member yadg-list"><p class="yadg-p "><a href="./SeriesExponent/Sign.html"><h3 class="yadg-h3 ">Sign</h3></a>Property</p></li><li class="yadg-li yadg-member yadg-list"><p class="yadg-p "><a href="./SeriesExponent/Undecided.html"><h3 class="yadg-h3 ">Undecided</h3></a>Field</p></li></ul></p>
+<!--Bottom begin-->
+
+<br><br><br><br>
+<br><br><br><br>
+<br><br><br><br>
+<br><br><br><br>
+<br><br><br><br>
+<br><br><br><br>
+<a href="https://angouri.org">Angouri</a> © 2019-2026 &middot; 
+<a href="https://github.com/asc-community/AngouriMath">Project's repo</a> &middot; 
+<a href="https://github.com/asc-community/AngouriMathSite">Site's repo</a> &middot; 
+<a href="https://iconify.design/icon-sets/octicon/" target="_blank">Octicons</a> &middot; 
+<a href="https://github.com/asc-community/AngouriMathSite#transparency">Transparency</a> &middot; 
+7323 pages online
+</div>
+</body>
+
+
+
+
+</html>

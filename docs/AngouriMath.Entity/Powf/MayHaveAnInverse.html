@@ -90,7 +90,7 @@
 
 <!--Top end-->
 
-<p class="yadg-p "><a href="../../AngouriMath.Entity/Powf.html">&#8592; Back to list of members</a></p><p class="yadg-p "><p class="yadg-p "><h1 class="yadg-h1 ">MayHaveAnInverse&#8203;(AngouriMath.&#8203;Entity.&#8203;Matrix)</h1><p class="yadg-p "><span class="iconify" data-icon="octicon:diamond-16"></span>&nbsp;Method (no overloads)</p></p><p class="yadg-p "><p class="yadg-p "><strong class="yadg-strong ">Summary</strong></p><div class='yadg-summary'>            Whether a square matrix may have an inverse: not where its determinant is zero.<br>            </div><p class="yadg-p "><strong class="yadg-strong ">Remarks</strong></p><div class='yadg-remarks'>            Asked of the exact elimination, not of <a href="../../AngouriMath.Entity/Matrix/Inverse.html">Inverse</a> or<br>            <a href="../../AngouriMath.Entity/Matrix/Determinant.html">Determinant</a>, which can go through GenericTensor's compiled<br>            operations: those are not safe in a native build, and every node reaches this.<br>            Using them here broke the native build of every wrapper. A determinant the<br>            elimination cannot write is not known to be zero.<br>            </div></p></p>
+<p class="yadg-p "><a href="../../AngouriMath.Entity/Powf.html">&#8592; Back to list of members</a></p><p class="yadg-p "><p class="yadg-p "><h1 class="yadg-h1 ">MayHaveAnInverse&#8203;(AngouriMath.&#8203;Entity.&#8203;Matrix)</h1><p class="yadg-p "><span class="iconify" data-icon="octicon:diamond-16"></span>&nbsp;Method (no overloads)</p></p><p class="yadg-p "><p class="yadg-p "><strong class="yadg-strong ">Summary</strong></p><div class='yadg-summary'>            Whether a square matrix may have an inverse: not where its determinant is zero.<br>            </div><p class="yadg-p "><strong class="yadg-strong ">Remarks</strong></p><div class='yadg-remarks'>            Asked of <a href="../../AngouriMath.Entity/Matrix/IsSingular.html">IsSingular</a>, which decides the determinant by its value.<br>            Asking only the exact elimination left a determinant it cannot write, Laplace's<br>            <c>(e^x)^2 - e^(2x)</c>, as not known to be zero, and the negative power divided by<br>            it: <c>[[e^x, e^(2x)], [1, e^x]]^(-1)</c> simplified to <c>NaN</c>.<br>            https://github.com/asc-community/AngouriMath/issues/2598<br>            <a href="../../AngouriMath.Entity/Matrix/Determinant.html">Determinant</a> is the elimination or a Laplace expansion written<br>            over the entries, neither of which goes through GenericTensor's compiled operations,<br>            which a native build cannot publish.<br>            https://github.com/asc-community/AngouriMath/issues/2147<br>            </div></p></p>
 <!--Bottom begin-->
 
 <br><br><br><br>
@@ -104,7 +104,7 @@
 <a href="https://github.com/asc-community/AngouriMathSite">Site's repo</a> &middot; 
 <a href="https://iconify.design/icon-sets/octicon/" target="_blank">Octicons</a> &middot; 
 <a href="https://github.com/asc-community/AngouriMathSite#transparency">Transparency</a> &middot; 
-6091 pages online
+7323 pages online
 </div>
 </body>
 

@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="AngouriMath, an open-source symbolic algebra library for .NET: solve equations and systems, simplify, differentiate, integrate, take limits, and compile expressions.">
+    <title>AngouriMath | docs/AngouriMath.Functions.Algebra.AnalyticalSolving/SolutionParameters/AwayFromPoles</title>    
+    <link rel="shortcut icon" href="/img/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="../../../styles.css">
+    <link rel="stylesheet" href="../../../themes.css">
+    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Overpass+Mono">
+    
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+<script src="https://buttons.github.io/buttons.js"></script>
+
+<script src="https://code.iconify.design/1/1.0.7/iconify.min.js"></script>
+
+<link rel="stylesheet"
+      href="https://unpkg.com/@highlightjs/cdn-assets@11.6.0/styles/rainbow.min.css">
+<script src="https://unpkg.com/@highlightjs/cdn-assets@11.6.0/highlight.min.js"></script>
+<script>hljs.highlightAll();</script>
+
+</head>
+
+<body>
+
+
+<nav class="nav-left pc" aria-label="Site">
+<div class="centered nav-top">
+<div>
+
+<div class="centered">
+    <img class="logo pc" src="../../../img/icon_cropped.png" width="120" height="120" alt=""/>
+</div>
+
+<h3>AngouriMath</h3>
+<p class="slogan pc">Symbolics for .NET</p>
+</div>
+<br>
+</div>
+
+<h4 class="toc-heading">Table of contents</h4>
+<ul class='table-of-contents'>
+    <li><!--active_-->          <span aria-hidden="true" class="iconify" data-icon="octicon:home-16" data-inline="true"></span><a href="../../../" title="Main page with all key points">Home page</a>                                              </li>
+    <li><!--active_quickstart--><span aria-hidden="true" class="iconify" data-icon="octicon:zap-16" data-inline="true"></span><a href="../../../quickstart">Quick start</a>                                                    </li>
+    <li><!--active_wiki-->      <span aria-hidden="true" class="iconify" data-icon="octicon:book-16" data-inline="true"></span><a href="../../../wiki">Wiki</a>                                                               </li>
+    <li class="active-link">      <span aria-hidden="true" class="iconify" data-icon="octicon:database-16" data-inline="true"></span><a href="../../../docs/namespaces.html">Almanac</a>                                                    </li>
+    <li><!--active_research-->         <span aria-hidden="true" class="iconify" data-icon="octicon:beaker-16" data-inline="true"></span><a href="../../../research">Research</a>
+    <li><!--active_whatsnew-->  <span aria-hidden="true" class="iconify" data-icon="octicon:flame-16" data-inline="true"></span><a href="../../../whatsnew">What's new</a>                                                    </li>
+    <li><!--active_demo-->      <span aria-hidden="true" class="iconify" data-icon="octicon:code-review-16" data-inline="true"></span><a class="try-live" href="../../../live/" title="AngouriMath in your browser, nothing to install">Try it live</a>                                                               </li>
+    <li><span aria-hidden="true" class="iconify" data-icon="octicon:mark-github-16" data-inline="true"></span><a href="https://github.com/asc-community/AngouriMath" target="_blank">GitHub</a>     </li>
+    <li><span aria-hidden="true" class="iconify" data-icon="octicon:bug-16" data-inline="true"></span><a href="https://github.com/asc-community/AngouriMath/issues/new/choose" target="_blank">Report a bug</a></li>
+    <li><span aria-hidden="true" class="iconify" data-icon="octicon:comment-discussion-16" data-inline="true"></span><a href="../../../#contacts">Contacts</a>    </li>
+</ul>
+
+</nav>
+
+<div class="main">
+<div class="head-of-page">
+
+<!--Head of page for mobiles-->
+<div class="centered phone">
+<img class="logo" src="../../../img/icon_cropped.png" width="100" alt=""/>
+<h2>AngouriMath</h2>
+<p><a class="try-live" href="../../../live/">Try it live</a></p>
+</div>
+<!--End-->
+
+<!--For mobiles-->
+<details class="phone"><summary>Navigation</summary>
+<div class="centered link-block-mob">
+<a href="../../../">Home</a>
+<a href="../../../quickstart">Quick start</a>
+<a href="../../../wiki">Wiki</a>
+<a href="../../../docs/namespaces.html">Almanac</a>
+<a href="../../../research">Research</a>
+<a href="../../../whatsnew">What's new</a>
+<a class="try-live" href="../../../live/">Try it live</a>
+<a href="../../../why">Use</a>
+<a href="https://angouri.org" target="_blank">Angouri.org</a>
+<a href="https://github.com/asc-community/AngouriMath" target="_blank">GitHub</a>
+<a href="https://github.com/asc-community/AngouriMath/issues/new/choose" target="_blank">Report a bug</a>
+<a href="../../../#contacts">Contacts</a>
+</div>
+</details>
+<!--End-->
+
+</div>
+
+<!--Top end-->
+
+<p class="yadg-p "><a href="../../AngouriMath.Functions.Algebra.AnalyticalSolving/SolutionParameters.html">&#8592; Back to list of members</a></p><p class="yadg-p "><p class="yadg-p "><h1 class="yadg-h1 ">AwayFromPoles&#8203;(AngouriMath.&#8203;Entity,&#8203;System.&#8203;Collections.&#8203;Generic.&#8203;IReadOnlyList{AngouriMath.&#8203;Entity},&#8203;System.&#8203;Func{AngouriMath.&#8203;Entity,&#8203;AngouriMath.&#8203;Entity},&#8203;AngouriMath.&#8203;Entity,&#8203;AngouriMath.&#8203;Entity.&#8203;Variable)</h1><p class="yadg-p "><span class="iconify" data-icon="octicon:diamond-16"></span>&nbsp;Method (no overloads)</p></p><p class="yadg-p "><p class="yadg-p "><strong class="yadg-strong ">Summary</strong></p><div class='yadg-summary'>            The family <text class="yadg-text cw">root</text> without its members that are among<br>            <text class="yadg-text cw">poles</text>, as families whose members are all kept; <text class="yadg-text cw">root</text>            alone where which members are poles is not decided.<br>            </div><p class="yadg-p "><strong class="yadg-strong ">Remarks</strong></p><div class='yadg-remarks'><para>            The root is <c>a n + b</c> in a whole parameter <c>n</c> the equation being solved<br>            minted, over the whole numbers. A pole <c>p</c> is a member at <c>n = (p - b)/a</c> where<br>            that is a whole number. A family of poles <c>c k + d</c> meets it where<br>            <c>(a/c) n + (b - d)/c</c> is a whole number: with <c>a/c = p/q</c> in lowest terms that is<br>            one class of <c>n</c> modulo <c>q</c>, or none, and with <c>a/c</c> not rational it is one<br>            <c>n</c> at most, since two would make <c>a/c</c> a ratio of whole numbers. So<br>            <c>tan(x) cos(x) = 0</c> loses <c>pi/2 + 2 pi n</c>, every member of which is a pole of the<br>            tangent, <c>ln(x) sin(x) = 0</c> loses <c>2 pi n</c> at <c>n = 0</c> alone, and so does<br>            <c>cot(x) sin(pi x) = 0</c> lose <c>n</c>, whose members meet <c>pi k</c> at 0 only.<br>            </para><para>            A family of poles can run one way only: <c>gamma(u)</c> has no value at<br>            <c>u = -k</c> for <c>k &gt;= 0</c>. Where it meets a class of <c>n</c>, the members of the<br>            class from one of them on are poles, so <c>sin(pi x) gamma(x) = 0</c> keeps the whole numbers<br>            from 1 on.<br>            </para><para>            What is left is written over the classes modulo the least common multiple of the<br>            <c>q</c>s that are kept, each with a new parameter, over the whole numbers other than the<br>            single members dropped from it, or over the whole numbers on one side of the first pole.<br>            </para><para><c>a</c>, <c>b</c>, <c>c</c> and <c>d</c> can have the equation's own names in them:<br>            <c>sin(a x) ln(x) = 0</c> loses <c>2 pi n / a</c> at <c>n = 0</c>, which is 0 whatever<br>            <c>a</c> is. Each name is put at one number to read the ratios off, and<br>            <text class="yadg-text cw">whereItHasAValue</text> is asked of the member as it is written, so what is<br>            dropped is no root at any value of the names. A member that is a pole at single values of a<br>            name, as <c>2 pi / a</c> is one of <c>ln(x - 1)</c> at <c>a = 2 pi</c>, is kept.<br>            https://github.com/asc-community/AngouriMath/issues/3096<br>            </para><para>            The ratios are read off values to a hundred digits, a <c>q</c> up to<br>            <a href="../../AngouriMath.Functions.Algebra.AnalyticalSolving/SolutionParameters/MostPoleClasses.html">MostPoleClasses</a>, and the one meeting of a ratio that is not rational is<br>            looked for among <c>|n| &lt;=</c><a href="../../AngouriMath.Functions.Algebra.AnalyticalSolving/SolutionParameters/MostMeetingSearched.html">MostMeetingSearched</a>; a member is dropped only<br>            where <text class="yadg-text cw">whereItHasAValue</text> gives null for it, and a class or a run of one only where it<br>            does for two of its members, so a coincidence in the digits keeps a member rather than dropping<br>            one. A member it gives with a condition is taken out of the family and written beside it with that<br>            condition: <c>sin(x) x^b = 0</c> has the root 0 provided <c>Re(b) &gt; 0</c>.<br>            https://github.com/asc-community/AngouriMath/issues/2852<br>            </para><para>            A root that is a power of a line, <c>s (a n + b)^r + t</c> with a rational <c>r</c>, is read the same way, a pole<br>            <c>p</c> being at <c>a n + b = ((p - t)/s)^(1/r)</c>, or at that times a root of unity: the root<br>            <c>sqrt(2 pi n)</c> of <c>sin(x^2)/x = 0</c> is met by the pole 0 at <c>n = 0</c>. A family of poles that is the same<br>            power of a line is one of lines there, and another is read off its members, by<br>            <a href="../../AngouriMath.Functions.Algebra.AnalyticalSolving/SolutionParameters/MeetingsAlong.html">MeetingsAlong(AngouriMath.Functions.Algebra.AnalyticalSolving.SolutionParameters.PowerOfALine,AngouriMath.Functions.Algebra.AnalyticalSolving.SolutionParameters.PowerOfALine,PeterO.Numbers.EInteger,PeterO.Numbers.EInteger,System.Func{PeterO.Numbers.EInteger,System.Boolean})</a>.<br>            </para><para>            A family that is of neither shape, or that the poles meet at members which are no class, run or few single ones, is<br>            provided the domain condition of <text class="yadg-text cw">equation</text> at it, where a member near 0 is a pole and<br>            another is not: judged by that one member it would be dropped whole.<br>            <c>sin(pi x^2) cot(pi x) = 0</c> is <c>sqrt(n)</c> provided the sine of <c>pi sqrt(n)</c> is not 0, that is, where<br>            <c>n</c> is no square.<br>            https://github.com/asc-community/AngouriMath/issues/3101<br>            </para><para>            A family of finitely many values is its values that are no poles; see <a href="../../AngouriMath.Functions.Algebra.AnalyticalSolving/SolutionParameters/TheFewValuesOf.html">TheFewValuesOf(AngouriMath.Entity)</a>.<br>            </para><para>            A parameter over the reals or a part of them, the <c>t_1</c> of <c>floor(x) = 0</c>, is a name to the above, and<br>            what is left of the family is provided it is at none of the poles it passes through; see <a href="../../AngouriMath.Functions.Algebra.AnalyticalSolving/SolutionParameters/WhereItIsAtNoPole.html">WhereItIsAtNoPole(AngouriMath.Functions.Algebra.AnalyticalSolving.SolutionParameters,AngouriMath.Entity,System.Func{AngouriMath.Entity,AngouriMath.Entity},AngouriMath.Entity,AngouriMath.Entity.Variable)</a>.<br>            </para></div></p></p>
+<!--Bottom begin-->
+
+<br><br><br><br>
+<br><br><br><br>
+<br><br><br><br>
+<br><br><br><br>
+<br><br><br><br>
+<br><br><br><br>
+<a href="https://angouri.org">Angouri</a> © 2019-2026 &middot; 
+<a href="https://github.com/asc-community/AngouriMath">Project's repo</a> &middot; 
+<a href="https://github.com/asc-community/AngouriMathSite">Site's repo</a> &middot; 
+<a href="https://iconify.design/icon-sets/octicon/" target="_blank">Octicons</a> &middot; 
+<a href="https://github.com/asc-community/AngouriMathSite#transparency">Transparency</a> &middot; 
+7323 pages online
+</div>
+</body>
+
+
+
+
+</html>

@@ -90,7 +90,7 @@
 
 <!--Top end-->
 
-<p class="yadg-p "><a href="../../AngouriMath.Functions/MultivariatePolynomial.html">&#8592; Back to list of members</a></p><p class="yadg-p "><p class="yadg-p "><h1 class="yadg-h1 ">MaxVariables</h1><p class="yadg-p "><span class="iconify" data-icon="octicon:diamond-16"></span>&nbsp;Field</p></p><p class="yadg-p "><p class="yadg-p "><strong class="yadg-strong ">Summary</strong></p><div class='yadg-summary'>One byte of the packed monomial each, so eight of them fit.</div></p></p>
+<p class="yadg-p "><a href="../../AngouriMath.Functions/MultivariatePolynomial.html">&#8592; Back to list of members</a></p><p class="yadg-p "><p class="yadg-p "><h1 class="yadg-h1 ">MaxVariables</h1><p class="yadg-p "><span class="iconify" data-icon="octicon:diamond-16"></span>&nbsp;Field</p></p><p class="yadg-p "><p class="yadg-p "><strong class="yadg-strong ">Summary</strong></p><div class='yadg-summary'>            The most variables the solvers, the integrator, the evaluator and the quantifier<br>            rules ask this about, and what <a href="../../AngouriMath.Functions/MultivariatePolynomial/TryParse.html">TryParse(AngouriMath.Entity,System.Collections.Generic.IReadOnlyDictionary{AngouriMath.Entity.Variable,System.Int32})</a>            reads unless told otherwise.<br>            </div><p class="yadg-p "><strong class="yadg-strong ">Remarks</strong></p><div class='yadg-remarks'>            It was the most a packed monomial held, one byte each in one word. A<br>            <a href="../../AngouriMath.Functions/Monomial.html">Monomial</a> holds <a href="../../AngouriMath.Functions/Monomial/Capacity.html">Capacity</a> now, and only<br>            the rational canonical form reads that many: what it does with a polynomial is bounded<br>            by the term count, while the searches the other callers run grow with the number of<br>            variables, and none of them has been measured past eight.<br>            https://github.com/asc-community/AngouriMath/issues/2721<br>            </div></p></p>
 <!--Bottom begin-->
 
 <br><br><br><br>
@@ -104,7 +104,7 @@
 <a href="https://github.com/asc-community/AngouriMathSite">Site's repo</a> &middot; 
 <a href="https://iconify.design/icon-sets/octicon/" target="_blank">Octicons</a> &middot; 
 <a href="https://github.com/asc-community/AngouriMathSite#transparency">Transparency</a> &middot; 
-6091 pages online
+7323 pages online
 </div>
 </body>
 

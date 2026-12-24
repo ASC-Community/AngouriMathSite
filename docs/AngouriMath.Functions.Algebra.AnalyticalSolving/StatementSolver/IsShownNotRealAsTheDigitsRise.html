@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="AngouriMath, an open-source symbolic algebra library for .NET: solve equations and systems, simplify, differentiate, integrate, take limits, and compile expressions.">
+    <title>AngouriMath | docs/AngouriMath.Functions.Algebra.AnalyticalSolving/StatementSolver/IsShownNotRealAsTheDigitsRise</title>    
+    <link rel="shortcut icon" href="/img/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="../../../styles.css">
+    <link rel="stylesheet" href="../../../themes.css">
+    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Overpass+Mono">
+    
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+<script src="https://buttons.github.io/buttons.js"></script>
+
+<script src="https://code.iconify.design/1/1.0.7/iconify.min.js"></script>
+
+<link rel="stylesheet"
+      href="https://unpkg.com/@highlightjs/cdn-assets@11.6.0/styles/rainbow.min.css">
+<script src="https://unpkg.com/@highlightjs/cdn-assets@11.6.0/highlight.min.js"></script>
+<script>hljs.highlightAll();</script>
+
+</head>
+
+<body>
+
+
+<nav class="nav-left pc" aria-label="Site">
+<div class="centered nav-top">
+<div>
+
+<div class="centered">
+    <img class="logo pc" src="../../../img/icon_cropped.png" width="120" height="120" alt=""/>
+</div>
+
+<h3>AngouriMath</h3>
+<p class="slogan pc">Symbolics for .NET</p>
+</div>
+<br>
+</div>
+
+<h4 class="toc-heading">Table of contents</h4>
+<ul class='table-of-contents'>
+    <li><!--active_-->          <span aria-hidden="true" class="iconify" data-icon="octicon:home-16" data-inline="true"></span><a href="../../../" title="Main page with all key points">Home page</a>                                              </li>
+    <li><!--active_quickstart--><span aria-hidden="true" class="iconify" data-icon="octicon:zap-16" data-inline="true"></span><a href="../../../quickstart">Quick start</a>                                                    </li>
+    <li><!--active_wiki-->      <span aria-hidden="true" class="iconify" data-icon="octicon:book-16" data-inline="true"></span><a href="../../../wiki">Wiki</a>                                                               </li>
+    <li class="active-link">      <span aria-hidden="true" class="iconify" data-icon="octicon:database-16" data-inline="true"></span><a href="../../../docs/namespaces.html">Almanac</a>                                                    </li>
+    <li><!--active_research-->         <span aria-hidden="true" class="iconify" data-icon="octicon:beaker-16" data-inline="true"></span><a href="../../../research">Research</a>
+    <li><!--active_whatsnew-->  <span aria-hidden="true" class="iconify" data-icon="octicon:flame-16" data-inline="true"></span><a href="../../../whatsnew">What's new</a>                                                    </li>
+    <li><!--active_demo-->      <span aria-hidden="true" class="iconify" data-icon="octicon:code-review-16" data-inline="true"></span><a class="try-live" href="../../../live/" title="AngouriMath in your browser, nothing to install">Try it live</a>                                                               </li>
+    <li><span aria-hidden="true" class="iconify" data-icon="octicon:mark-github-16" data-inline="true"></span><a href="https://github.com/asc-community/AngouriMath" target="_blank">GitHub</a>     </li>
+    <li><span aria-hidden="true" class="iconify" data-icon="octicon:bug-16" data-inline="true"></span><a href="https://github.com/asc-community/AngouriMath/issues/new/choose" target="_blank">Report a bug</a></li>
+    <li><span aria-hidden="true" class="iconify" data-icon="octicon:comment-discussion-16" data-inline="true"></span><a href="../../../#contacts">Contacts</a>    </li>
+</ul>
+
+</nav>
+
+<div class="main">
+<div class="head-of-page">
+
+<!--Head of page for mobiles-->
+<div class="centered phone">
+<img class="logo" src="../../../img/icon_cropped.png" width="100" alt=""/>
+<h2>AngouriMath</h2>
+<p><a class="try-live" href="../../../live/">Try it live</a></p>
+</div>
+<!--End-->
+
+<!--For mobiles-->
+<details class="phone"><summary>Navigation</summary>
+<div class="centered link-block-mob">
+<a href="../../../">Home</a>
+<a href="../../../quickstart">Quick start</a>
+<a href="../../../wiki">Wiki</a>
+<a href="../../../docs/namespaces.html">Almanac</a>
+<a href="../../../research">Research</a>
+<a href="../../../whatsnew">What's new</a>
+<a class="try-live" href="../../../live/">Try it live</a>
+<a href="../../../why">Use</a>
+<a href="https://angouri.org" target="_blank">Angouri.org</a>
+<a href="https://github.com/asc-community/AngouriMath" target="_blank">GitHub</a>
+<a href="https://github.com/asc-community/AngouriMath/issues/new/choose" target="_blank">Report a bug</a>
+<a href="../../../#contacts">Contacts</a>
+</div>
+</details>
+<!--End-->
+
+</div>
+
+<!--Top end-->
+
+<p class="yadg-p "><a href="../../AngouriMath.Functions.Algebra.AnalyticalSolving/StatementSolver.html">&#8592; Back to list of members</a></p><p class="yadg-p "><p class="yadg-p "><h1 class="yadg-h1 ">IsShownNotRealAsTheDigitsRise&#8203;(AngouriMath.&#8203;Entity)</h1><p class="yadg-p "><span class="iconify" data-icon="octicon:diamond-16"></span>&nbsp;Method (no overloads)</p></p><p class="yadg-p "><p class="yadg-p "><strong class="yadg-strong ">Summary</strong></p><div class='yadg-summary'>            Whether an interval enclosing <text class="yadg-text cw">root</text>, a number with no symbol in it, leaves 0 out of<br>            its imaginary part at some number of digits up to a reach set by the numbers it is written with, as<br>            <a href="../../AngouriMath.Functions.Algebra.AnalyticalSolving/StatementSolver/IsShownNotZeroAsTheDigitsRise.html">IsShownNotZeroAsTheDigitsRise(AngouriMath.Entity)</a> encloses a residual; never where a decimal in it<br>            was worked out.<br>            </div><p class="yadg-p "><strong class="yadg-strong ">Remarks</strong></p><div class='yadg-remarks'>            A root that is not real but is within <c>10^-100</c> of the axis encloses with an imaginary part that<br>            holds 0, as a real root written through non-real intermediates does. Its imaginary part is that<br>            small only where the numbers it is written with are large, small, or written with many digits:<br>            <c>sqrt(2) -+ 10^-150 i</c>, the roots of <c>x^2 - 2 sqrt(2) x + 2 + 10^-300</c>, and<br>            <c>0.7071... -+ 4.1e-121 i</c>, two roots of <c>x^3 - 3/2 x + (2 + 10^-240) / (2 sqrt(2))</c>, whose<br>            <c>2 + 10^-240</c> has 241 digits. So the digits start past those the numbers take, and double as<br>            far as twice them, or as the reach <a href="../../AngouriMath.Functions.Algebra.AnalyticalSolving/StatementSolver/SizeOf.html">SizeOf(AngouriMath.Entity)</a> works out where that is further. A real<br>            root holds 0 at every step, so that is what it costs; with numbers of <a href="../../AngouriMath.Functions.Algebra.AnalyticalSolving/StatementSolver/FewWrittenDigits.html">FewWrittenDigits</a>            digits or fewer nothing is evaluated here, which keeps the real roots of a cubic or a quartic with<br>            small coefficients, written through non-real intermediates, free of it.<br>            https://github.com/asc-community/AngouriMath/issues/2891<br>            <para>            A root with no interval, where an argument of a logarithm or a power is enclosed across the negative<br>            real axis, is not real where it is shown not real on each side of each: a cluster of roots closer<br>            than the working digits answered by Ferrari's formula has such roots, and over the reals the four<br>            roots of a quartic with the roots <c>sqrt(2) -+ 10^-100</c> and <c>1 -+ 10^-100 i</c> were all answered.<br>            The powers its roots share are worked out once for each number of digits.<br>            https://github.com/asc-community/AngouriMath/issues/2913<br>            </para><para>            The size of a power or a product is also read from its value, by <a href="../../AngouriMath.Functions.Algebra.AnalyticalSolving/StatementSolver/OrdersOfTheProducts.html">OrdersOfTheProducts(AngouriMath.Entity)</a>: a number<br>            is as small when it is a power of a power, each written to the tenth, and over the reals the roots<br>            <c>sqrt(2) -+ (sqrt(2) - 1)^300 i</c> of <c>x^2 - 2 sqrt(2) x + 2 + (((sqrt(2) - 1)^10)^10)^6</c>, about<br>            <c>10^-115</c> off the axis, were kept.<br>            https://github.com/asc-community/AngouriMath/issues/2891<br>            </para></div></p></p>
+<!--Bottom begin-->
+
+<br><br><br><br>
+<br><br><br><br>
+<br><br><br><br>
+<br><br><br><br>
+<br><br><br><br>
+<br><br><br><br>
+<a href="https://angouri.org">Angouri</a> © 2019-2026 &middot; 
+<a href="https://github.com/asc-community/AngouriMath">Project's repo</a> &middot; 
+<a href="https://github.com/asc-community/AngouriMathSite">Site's repo</a> &middot; 
+<a href="https://iconify.design/icon-sets/octicon/" target="_blank">Octicons</a> &middot; 
+<a href="https://github.com/asc-community/AngouriMathSite#transparency">Transparency</a> &middot; 
+7323 pages online
+</div>
+</body>
+
+
+
+
+</html>
