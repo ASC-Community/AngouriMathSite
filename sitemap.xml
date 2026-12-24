@@ -1161,6 +1161,7 @@
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity.Number.Real/MachineNumberGate/IntegerTolerance.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity.Number.Real/MachineNumberGate/ScaledRounding.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity.Number.Real/MachineNumberGate/ScaledTolerance.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Entity.Number.Real/RangeRecord.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity.Number.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity.Number/Complex.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity.Number/Complex/%23ctor.html</loc></url>
@@ -1210,6 +1211,7 @@
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity.Number/Integer/CompareTo.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity.Number/Integer/CountDivisors.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity.Number/Integer/Create.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Entity.Number/Integer/CreateNotShared.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity.Number/Integer/Deconstruct.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity.Number/Integer/DefaultCodomain.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity.Number/Integer/EInteger.html</loc></url>
