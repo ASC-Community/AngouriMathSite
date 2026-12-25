@@ -90,7 +90,7 @@
 
 <!--Top end-->
 
-<p class="yadg-p "><a href="../../AngouriMath.Functions.Algebra.AnalyticalSolving/AnalyticalInequalitySolver.html">&#8592; Back to list of members</a></p><p class="yadg-p "><p class="yadg-p "><h1 class="yadg-h1 ">Solve&#8203;(AngouriMath.&#8203;Entity,&#8203;AngouriMath.&#8203;Entity.&#8203;Variable)</h1><p class="yadg-p "><span class="iconify" data-icon="octicon:diamond-16"></span>&nbsp;Method (no overloads)</p></p><p class="yadg-p "><p class="yadg-p "><strong class="yadg-strong ">Summary</strong></p><div class='yadg-summary'>            Considers expr &gt; 0, and answers <text class="yadg-text cw">null</text> for an inequality it cannot<br>            read, which <a href="../../AngouriMath/Entity/Solve.html">Solve(AngouriMath.Entity.Variable)</a> reports as unsupported and the<br>            library's own callers read as not solved.<br>            </div></p></p>
+<p class="yadg-p "><a href="../../AngouriMath.Functions.Algebra.AnalyticalSolving/AnalyticalInequalitySolver.html">&#8592; Back to list of members</a></p><p class="yadg-p "><p class="yadg-p "><h1 class="yadg-h1 ">Solve&#8203;(AngouriMath.&#8203;Entity,&#8203;AngouriMath.&#8203;Entity.&#8203;Variable,&#8203;AngouriMath.&#8203;Entity,&#8203;System.&#8203;Boolean)</h1><p class="yadg-p "><span class="iconify" data-icon="octicon:diamond-16"></span>&nbsp;Method (no overloads)</p></p><p class="yadg-p "><p class="yadg-p "><strong class="yadg-strong ">Summary</strong></p><div class='yadg-summary'>            Considers expr &gt; 0, and answers <text class="yadg-text cw">null</text> for an inequality it cannot<br>            read, which <a href="../../AngouriMath/Entity/Solve.html">Solve(AngouriMath.Entity.Variable)</a> reports as unsupported and the<br>            library's own callers read as not solved.<br>            </div><p class="yadg-p "><strong class="yadg-strong ">Remarks</strong></p><div class='yadg-remarks'>            With <text class="yadg-text cw">whereZero</text> it is the strict part of <c>expr &gt;= 0</c>, to which the caller adds the roots<br>            of <text class="yadg-text cw">expr</text>. Those are written over the leading coefficient and say nothing where a symbol makes<br>            it 0, so that case is answered here with its zeros: <c>a x + b &gt;= 0</c> holds at every x where a and b are 0.<br>            <text class="yadg-text cw">whereZero</text> is the condition for a zero to count: a quotient has none where its denominator is 0.<br>            <text class="yadg-text cw">withTheRoot</text> includes the root of a linear <text class="yadg-text cw">expr</text>, which is what is left there.<br>            https://github.com/asc-community/AngouriMath/issues/3163<br>            </div></p></p>
 <!--Bottom begin-->
 
 <br><br><br><br>
@@ -104,7 +104,7 @@
 <a href="https://github.com/asc-community/AngouriMathSite">Site's repo</a> &middot; 
 <a href="https://iconify.design/icon-sets/octicon/" target="_blank">Octicons</a> &middot; 
 <a href="https://github.com/asc-community/AngouriMathSite#transparency">Transparency</a> &middot; 
-7325 pages online
+7385 pages online
 </div>
 </body>
 
