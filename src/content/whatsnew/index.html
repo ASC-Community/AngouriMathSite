@@ -34,7 +34,26 @@ THIS IS A TEMPLATE {
 
 -->
 
-<details open><summary><strong>2.11.3</strong></summary>
+<details open><summary><strong>2.11.4</strong></summary>
+<p>
+    Wrong answers fixed, and nothing else. Four of them:
+</p>
+<ul>
+    <li><code>sin(x) = ln(x - 20)</code> had no solution over the reals, and there is one near 21.54. It is left as it is now;</li>
+    <li>the integral of <code>1/(x sqrt(x + 1))</code> from -2 to 0 was <code>-oo - 1.5708i</code>, and is <code>-oo + 1.5708i</code>;</li>
+    <li>the rational numbers between 0 and 1, <code>union({ x }, x in QQ) /\ [0; 1]</code>, were <code>{ 0, 1 }</code>;</li>
+    <li>with ten digits set, <code>sin(pi/2)</code> was <code>sqrt(3)/2</code>, and is <code>1</code>.</li>
+</ul>
+<p>
+    Some equations and integrals are left as they are now, where 2.11.3 gave an answer that was not safe. All changed
+    answers are in
+    <a href="https://github.com/asc-community/AngouriMath/blob/v2.11.4/BREAKING-CHANGES.md">BREAKING-CHANGES.md</a>,
+    and the full notes are on
+    <a href="https://github.com/asc-community/AngouriMath/releases/tag/v2.11.4">the 2.11.4 release</a>.
+</p>
+</details>
+
+<details><summary><strong>2.11.3</strong></summary>
 <p>
     Wrong answers fixed, and nothing else. Most were found by reading the rules one by one and asking of each: for
     which numbers is this false? Four of them:
