@@ -90,7 +90,7 @@
 
 <!--Top end-->
 
-<p class="yadg-p "><a href="../../AngouriMath.Core.Compilation/RealProducts.html">&#8592; Back to list of members</a></p><p class="yadg-p "><p class="yadg-p "><h1 class="yadg-h1 ">Power&#8203;(System.&#8203;Numerics.&#8203;Complex,&#8203;System.&#8203;Numerics.&#8203;Complex)</h1><p class="yadg-p "><span class="iconify" data-icon="octicon:diamond-16"></span>&nbsp;Method (no overloads)</p></p><p class="yadg-p "><p class="yadg-p "><strong class="yadg-strong ">Summary</strong></p><div class='yadg-summary'>            The power, real where both are real and it is: a positive base, or a negative one to a whole power.<br>            Pow(System.Numerics.Complex,System.Numerics.Complex) takes<br>            <c>e^(b ln a)</c>, which at an infinite base brings in <c>∞ · 0</c>, so <c>x^2</c> at <c>+oo</c> was<br>            <c>(NaN, NaN)</c>; and it gave <c>0</c> for <c>0^(-1)</c> and <c>1</c> for <c>0^0</c>, where evaluation has no value.<br>            Anything else is left to it. https://github.com/asc-community/AngouriMath/issues/2225<br>            </div></p></p>
+<p class="yadg-p "><a href="../../AngouriMath.Core.Compilation/RealProducts.html">&#8592; Back to list of members</a></p><p class="yadg-p "><p class="yadg-p "><h1 class="yadg-h1 ">Power&#8203;(System.&#8203;Numerics.&#8203;Complex,&#8203;System.&#8203;Numerics.&#8203;Complex)</h1><p class="yadg-p "><span class="iconify" data-icon="octicon:diamond-16"></span>&nbsp;Method (no overloads)</p></p><p class="yadg-p "><p class="yadg-p "><strong class="yadg-strong ">Summary</strong></p><div class='yadg-summary'>            The power, real where both are real and it is: a positive base, or a negative one to a whole power.<br>            Pow(System.Numerics.Complex,System.Numerics.Complex) takes<br>            <c>e^(b ln a)</c>, which at an infinite base brings in <c>∞ · 0</c>, so <c>x^2</c> at <c>+oo</c> was<br>            <c>(NaN, NaN)</c>; and it gave <c>0</c> for <c>0^(-1)</c> and <c>1</c> for <c>0^0</c>, where evaluation has no value.<br>            Anything else is left to it. https://github.com/asc-community/AngouriMath/issues/2225<br>            It also gives <c>1</c> for a number that does not exist to the power 0 and <c>0</c> for 0 to such a power, and<br>            <c>0</c> for <c>0^z</c> whatever <c>z</c> is, where evaluation has that value for a <c>z</c> of positive real part<br>            only: <c>(x/x)^0</c> was 1 at 0, and <c>x^(1/x)</c> and <c>0^(x i)</c> were 0.<br>            </div></p></p>
 <!--Bottom begin-->
 
 <br><br><br><br>
@@ -104,7 +104,7 @@
 <a href="https://github.com/asc-community/AngouriMathSite">Site's repo</a> &middot; 
 <a href="https://iconify.design/icon-sets/octicon/" target="_blank">Octicons</a> &middot; 
 <a href="https://github.com/asc-community/AngouriMathSite#transparency">Transparency</a> &middot; 
-7385 pages online
+7427 pages online
 </div>
 </body>
 

@@ -90,7 +90,7 @@
 
 <!--Top end-->
 
-<p class="yadg-p "><a href="../../AngouriMath.Entity/Roundf.html">&#8592; Back to list of members</a></p><p class="yadg-p "><p class="yadg-p "><h1 class="yadg-h1 ">ToSymPy</h1><p class="yadg-p "><span class="iconify" data-icon="octicon:diamond-16"></span>&nbsp;Method (no overloads)</p></p><p class="yadg-p "><p class="yadg-p "><strong class="yadg-strong ">Remarks</strong></p><div class='yadg-remarks'>             SymPy has no symbolic round -- `RoundFunction` is an abstract base and<br>             raises, and `.round()` is a method on a concrete number rather than a<br>             function of an expression. So this is built out of what SymPy does have.<br>            <br>             It is deliberately not `sympy.floor(x + 1/2)`, which is the obvious<br>             translation and is wrong at every tie: that sends 1/2 to 1 and 5/2 to 3,<br>             where rounding half to even gives 0 and 2. The correction below is exactly<br>             the tie case -- when the fractional part is a half and the candidate is odd,<br>             step down to the even neighbour -- and was checked against SymPy's own<br>             `Rational.round()` on ties, non-ties and negatives.<br>             </div></p></p>
+<p class="yadg-p "><a href="../../AngouriMath.Entity/Roundf.html">&#8592; Back to list of members</a></p><p class="yadg-p "><p class="yadg-p "><h1 class="yadg-h1 ">ToSymPy</h1><p class="yadg-p "><span class="iconify" data-icon="octicon:diamond-16"></span>&nbsp;Method (no overloads)</p></p><p class="yadg-p "><p class="yadg-p "><strong class="yadg-strong ">Remarks</strong></p><div class='yadg-remarks'>             SymPy has no symbolic round -- `RoundFunction` is an abstract base and<br>             raises, and `.round()` is a method on a concrete number rather than a<br>             function of an expression. So this is built out of what SymPy does have.<br>            <br>             It is deliberately not `sympy.floor(x + 1/2)`, which is the obvious<br>             translation and is wrong at every tie: that sends 1/2 to 1 and 5/2 to 3,<br>             where rounding half to even gives 0 and 2. The correction below is exactly<br>             the tie case -- when the fractional part is a half and the candidate is odd,<br>             step down to the even neighbour -- and was checked against SymPy's own<br>             `Rational.round()` on ties, non-ties and negatives.<br>            <br>             SymPy's floor and frac take the real and the imaginary part apart, as round does here, and adding<br>             1/2 moves the real part only: at sqrt(-7/2), 1.87 i, that is i and round is 2 i. So an argument<br>             not known to be real is rounded in its two parts.<br>             </div></p></p>
 <!--Bottom begin-->
 
 <br><br><br><br>
@@ -104,7 +104,7 @@
 <a href="https://github.com/asc-community/AngouriMathSite">Site's repo</a> &middot; 
 <a href="https://iconify.design/icon-sets/octicon/" target="_blank">Octicons</a> &middot; 
 <a href="https://github.com/asc-community/AngouriMathSite#transparency">Transparency</a> &middot; 
-7385 pages online
+7427 pages online
 </div>
 </body>
 
