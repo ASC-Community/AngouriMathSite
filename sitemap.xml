@@ -1852,15 +1852,19 @@
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/AgreesWithTheIntegrand.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/AreEqual.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/At.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/BesideTheBorders.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/BetweenThePolesOfGamma.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/BreaksBetween.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/DenominatorsOf.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/DivergesAcross.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/EquationsOf.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/FurtherSamples.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/HasNoBreak.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/HasOneSign.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/Implicit.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/InOneArgument.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/IsNeverReal.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/IsNotRealFurtherOut.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/IsPositive.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/IsReal.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/IsRealForRealNames.html</loc></url>
@@ -1868,28 +1872,40 @@
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/KeptOutByTheIntegrand.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/KindAt.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/Listed.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/MeetTheEquations.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/Near.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/NoBoundIsAt.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/NotBetween.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/NumericPoles.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/Of.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/OfEachSign.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/OthersThan.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/OverRealParameters.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/Periodic.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/PointBetween.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/Pool.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/Sample.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/Samples.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/SideOf.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/SidesItHasAt.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/Solutions.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/SolutionsOf.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/SquareOf.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/StepAt.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/WhereReal.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/WithAZeroBetween.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/WithItsRootsRaised.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/WithItsZeroRadicandsTaken.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/divergesTo.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/fromIsTakenInside.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/integrand.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/isLeftOpen.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/isReadAtFewValues.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/isWidened.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/keptOutByTheIntegrand.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/numericPoles.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/toIsTakenInside.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/ways.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/wholeAntiderivative.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/CalculusOperator.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/CalculusOperator/%23ctor.html</loc></url>
@@ -3406,13 +3422,18 @@
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/Valuationf/ToString.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/ValuesOfAParameter.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/ValuesOfAParameter/Agree.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/ValuesOfAParameter/AnyIsFinite.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/ValuesOfAParameter/AnyIsFound.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/ValuesOfAParameter/AtOthers.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/ValuesOfAParameter/Compared.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/ValuesOfAParameter/IsUndefined.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/ValuesOfAParameter/LimitsAtAValue.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/ValuesOfAParameter/Taken.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/ValuesOfAParameter/Tried.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/ValuesOfAParameter/UndecidedValues.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/ValuesOfAParameter/WhereItHolds.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/ValuesOfAParameter/shift.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/ValuesOfAParameter/written.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/Variable.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/Variable/Codomain.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/Variable/ConstantList.html</loc></url>
@@ -6898,6 +6919,7 @@
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/ExpandOverSum.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/Factorial.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/Factorize.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/FewLimits.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/FlatOnItsPieces.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/Floor.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/FreeVariables.html</loc></url>
@@ -7015,6 +7037,7 @@
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/Min.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/MixesANumberWithATruthValue.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/Mod.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/MostNodes.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/NearAPole.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/NearTheMarkedValues.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/NearestBreaksBeside.html</loc></url>

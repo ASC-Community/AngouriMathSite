@@ -126,7 +126,25 @@ THIS IS A TEMPLATE {
 
 -->
 
-<details open><summary><strong>2.11.5</strong></summary>
+<details open><summary><strong>2.11.6</strong></summary>
+<p>
+    Wrong answers fixed, and nothing else. A definite integral with letters in it could have a value where the integral
+    diverges, because there is a pole between the bounds:
+</p>
+<ul>
+    <li><code>integral(1/(x^2 + n*x + m), x, 0, 1)</code> was -4 for n = -1 and m = 1/4, and has no value there;</li>
+    <li><code>integral(1/(x^2 - a + 30), x, 0, 1)</code> was -1.24645&hellip; - 2.22144&hellip;i for a = 61/2, and has no value there.</li>
+</ul>
+<p>
+    Some integrals that had an answer in letters are left as integrals now, and have their values when the numbers are
+    put in. All changed answers are in
+    <a href="https://github.com/asc-community/AngouriMath/blob/v2.11.6/BREAKING-CHANGES.md">BREAKING-CHANGES.md</a>,
+    and the full notes are on
+    <a href="https://github.com/asc-community/AngouriMath/releases/tag/v2.11.6">the 2.11.6 release</a>.
+</p>
+</details>
+
+<details><summary><strong>2.11.5</strong></summary>
 <p>
     Wrong answers fixed, and nothing else. Some equations with roots or powers were answered with a wrong number
     beside the right one:
@@ -1321,7 +1339,7 @@ Added Tensor, system of equations, polynom divisions, periodic roots for solvers
 <a href="https://github.com/asc-community/AngouriMathSite">Site's repo</a> &middot; 
 <a href="https://iconify.design/icon-sets/octicon/" target="_blank">Octicons</a> &middot; 
 <a href="https://github.com/asc-community/AngouriMathSite#transparency">Transparency</a> &middot; 
-7456 pages online
+7479 pages online
 </div>
 </body>
 
