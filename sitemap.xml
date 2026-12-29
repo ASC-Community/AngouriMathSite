@@ -3845,6 +3845,7 @@
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.AnalyticalSolving/SolutionParameters/IsShownWithinOne.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.AnalyticalSolving/SolutionParameters/IsTiny.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.AnalyticalSolving/SolutionParameters/IsWhole.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.AnalyticalSolving/SolutionParameters/IsWrittenOffTheRealLine.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.AnalyticalSolving/SolutionParameters/LeavesOut.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.AnalyticalSolving/SolutionParameters/Line.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.AnalyticalSolving/SolutionParameters/MeetingOnce.html</loc></url>
@@ -3873,6 +3874,7 @@
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.AnalyticalSolving/SolutionParameters/RealRootsAlongALine.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.AnalyticalSolving/SolutionParameters/RealZerosOf.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.AnalyticalSolving/SolutionParameters/RealityOf.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.AnalyticalSolving/SolutionParameters/RowsWhereTheyCanBeReal.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.AnalyticalSolving/SolutionParameters/ScalesTried.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.AnalyticalSolving/SolutionParameters/SetOf.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.AnalyticalSolving/SolutionParameters/SignAgainst.html</loc></url>
@@ -7040,6 +7042,7 @@
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/MixesANumberWithATruthValue.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/Mod.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/MostNodes.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/MostNodesInAConditionOfTheSides.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/NearAPole.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/NearTheMarkedValues.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/NearestBreaksBeside.html</loc></url>
@@ -7189,6 +7192,7 @@
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/WithNodesReplaced.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/WithRealLogarithms.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/WithRealLogarithmsAtASymbolicBound.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/WithTheConditionsOfTheSides.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/WithTheGuardTakenBeside.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/WithTheRootSumsBeside.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/WithTheStepsTakenAtInfinity.html</loc></url>
