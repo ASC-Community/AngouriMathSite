@@ -1886,6 +1886,7 @@
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/Pool.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/Sample.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/Samples.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/SamplesOf.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/SideOf.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/SidesItHasAt.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Entity/BreaksBetweenTheBounds/Solutions.html</loc></url>
@@ -6811,6 +6812,7 @@
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/AcrossItsCut.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/AcrossTheCuts.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/AcrossTheRange.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/AcrossTheRangeOfACase.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/Against.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/AgainstItsValuesBesideTheBounds.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/Agree.html</loc></url>
@@ -7086,6 +7088,7 @@
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/ReadPart.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/ReadPastTheRange.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/RealSignBeside.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/RealWhereNotNegative.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/Reflected.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/Replace.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/RestsOnARounding.html</loc></url>
@@ -7165,7 +7168,9 @@
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/WhereAFactorIsZero.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/WhereConstantOnItsPieces.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/WhereItDoesNotJump.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/WhereItDoesNotStep.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/WhereNothingBreaks.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/WhereNothingStepsAtItsCut.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/WhereTheCaseItTakesIsDefined.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/WhereTheConnectiveIsDecided.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/WhereZeroAround.html</loc></url>
