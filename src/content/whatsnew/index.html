@@ -34,7 +34,26 @@ THIS IS A TEMPLATE {
 
 -->
 
-<details open><summary><strong>2.11.6</strong></summary>
+<details open><summary><strong>2.11.7</strong></summary>
+<p>
+    Wrong answers fixed, and nothing else. All of them are definite integrals with letters, in the integrand or in the
+    bounds, with the numbers put in afterwards:
+</p>
+<ul>
+    <li><code>integral(1/(x*(ln(x)^2 + a)), x, -3, -1/2)</code> was -2.9606 + 0.0234i for a = 1, and is 0.1809 + 0.0234i;</li>
+    <li><code>integral(sqrt(x - 1)/x, x, s, t)</code> was 3.1416 - 1.6713i from -3/2 to 1, across a pole, and has no value there;</li>
+    <li><code>integral(1/(a*x^2 + b*x + c), x, 1, +oo)</code> had no value for a = 1, b = 3 and c = 2, and is ln(3/2).</li>
+</ul>
+<p>
+    Some integrals over a range where a root or a logarithm is not real were right, and have no value in letters now.
+    With the numbers put in first they may have it. All changed answers are in
+    <a href="https://github.com/asc-community/AngouriMath/blob/v2.11.7/BREAKING-CHANGES.md">BREAKING-CHANGES.md</a>,
+    and the full notes are on
+    <a href="https://github.com/asc-community/AngouriMath/releases/tag/v2.11.7">the 2.11.7 release</a>.
+</p>
+</details>
+
+<details><summary><strong>2.11.6</strong></summary>
 <p>
     Wrong answers fixed, and nothing else. A definite integral with letters in it could have a value where the integral
     diverges, because there is a pole between the bounds:
