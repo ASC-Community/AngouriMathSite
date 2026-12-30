@@ -3683,6 +3683,7 @@
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.AnalyticalSolving/ModulusSolver/RealRootsOf.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.AnalyticalSolving/ModulusSolver/RootsWhereZero.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.AnalyticalSolving/ModulusSolver/SignOf.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.AnalyticalSolving/ModulusSolver/SolveForEachOrder.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.AnalyticalSolving/ModulusSolver/SolveOverTheComplexNumbers.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.AnalyticalSolving/ModulusSolver/SolveOverTheReals.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.AnalyticalSolving/ModulusSolver/TryReadReal.html</loc></url>
@@ -3899,6 +3900,7 @@
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.AnalyticalSolving/SolutionParameters/WithItsNamesReal.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.AnalyticalSolving/SolutionParameters/WithLogarithmsOfPowers.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.AnalyticalSolving/SolutionParameters/WithOppositesCancelled.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.AnalyticalSolving/SolutionParameters/WithWhatIsLeftOut.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.AnalyticalSolving/SolutionParameters/WithoutPoints.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.AnalyticalSolving/SolutionParameters/WithoutRootsRealNowhere.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.AnalyticalSolving/SolutionParameters/WithoutTheMembersAt.html</loc></url>
@@ -4142,15 +4144,21 @@
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.MonoidAlgebra/SparseTerms%601/Scale.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.MonoidAlgebra/SparseTerms%601/Terms.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.NumericalSolving.CountedRoots.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.NumericalSolving.CountedRoots/Bounded.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.NumericalSolving.CountedRoots/Bounded/%23ctor.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.NumericalSolving.CountedRoots/Disc.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.NumericalSolving.CountedRoots/Disc/%23ctor.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.NumericalSolving.CountedRoots/Polynomial.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.NumericalSolving.CountedRoots/Polynomial/At.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.NumericalSolving.CountedRoots/Polynomial/Inverse.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.NumericalSolving.CountedRoots/Polynomial/Normal.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.NumericalSolving.CountedRoots/Polynomial/NormalWith.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.NumericalSolving.CountedRoots/Polynomial/OnTheImaginaryAxis.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.NumericalSolving.CountedRoots/Polynomial/Over.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.NumericalSolving.CountedRoots/Polynomial/RealRootCount.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.NumericalSolving.CountedRoots/Polynomial/RoundedTo.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.NumericalSolving.CountedRoots/Polynomial/RoundedUpTo.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.NumericalSolving.CountedRoots/Polynomial/Sizes.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.NumericalSolving.CountedRoots/Polynomial/WithoutRepeatedRoots.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.NumericalSolving.DurandKerner.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.NumericalSolving.DurandKerner/Settling.html</loc></url>
@@ -4159,6 +4167,7 @@
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.NumericalSolving.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.NumericalSolving/CountedRoots.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.NumericalSolving/CountedRoots/All.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.NumericalSolving/CountedRoots/AllWithinABound.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.NumericalSolving/CountedRoots/Bits.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.NumericalSolving/CountedRoots/Completed.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.NumericalSolving/CountedRoots/DegreeAtMost.html</loc></url>
@@ -4166,11 +4175,14 @@
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.NumericalSolving/CountedRoots/FirstPoints.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.NumericalSolving/CountedRoots/Iterate.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.NumericalSolving/CountedRoots/MostBits.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.NumericalSolving/CountedRoots/MostBitsWithinABound.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.NumericalSolving/CountedRoots/MostCoefficientBits.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.NumericalSolving/CountedRoots/MostDegree.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.NumericalSolving/CountedRoots/Radii.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.NumericalSolving/CountedRoots/Read.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.NumericalSolving/CountedRoots/ReadWithinABound.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.NumericalSolving/CountedRoots/Root.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.NumericalSolving/CountedRoots/WithoutPowers.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.NumericalSolving/DurandKerner.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.NumericalSolving/DurandKerner/AnsweredKept.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra.NumericalSolving/DurandKerner/AsARoot.html</loc></url>
@@ -4330,6 +4342,8 @@
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra/EquationSolver.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra/EquationSolver/AllRows.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra/EquationSolver/AtASamplePoint.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra/EquationSolver/AwayFromThePoles.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra/EquationSolver/AwayFromThePolesAlong.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra/EquationSolver/Branches.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra/EquationSolver/FilterRoots.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra/EquationSolver/HasNoValueWhereItHolds.html</loc></url>
