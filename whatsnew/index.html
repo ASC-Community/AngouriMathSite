@@ -126,7 +126,25 @@ THIS IS A TEMPLATE {
 
 -->
 
-<details open><summary><strong>2.11.9</strong></summary>
+<details open><summary><strong>2.11.10</strong></summary>
+<p>
+    Four kinds of wrong answers fixed, and nothing else:
+</p>
+<ul>
+    <li><code>((((4 - x)^2 - x)^2 - x)^2 - x)^2 - x = 0</code> had 14 of its 16 roots, and has all 16: the roots of a polynomial are counted;</li>
+    <li>the solutions of <code>x^3 + a*x - 1 = 0</code> had no value at a = 0, and are 1 and -1/2 ± sqrt(3)/2 i there;</li>
+    <li><code>limit((1 + 10^(-101))^t, t, +oo)</code> was 1, and is +oo;</li>
+    <li><code>x^2 + y^2 = 0</code> with <code>x = a</code>, over the reals, had solutions for every a, and has one, 0 and 0, where a = 0.</li>
+</ul>
+<p>
+    All changed answers are in
+    <a href="https://github.com/asc-community/AngouriMath/blob/v2.11.10/BREAKING-CHANGES.md">BREAKING-CHANGES.md</a>,
+    and the full notes are on
+    <a href="https://github.com/asc-community/AngouriMath/releases/tag/v2.11.10">the 2.11.10 release</a>.
+</p>
+</details>
+
+<details><summary><strong>2.11.9</strong></summary>
 <p>
     Five wrong answers fixed, and nothing else:
 </p>
@@ -1388,7 +1406,7 @@ Added Tensor, system of equations, polynom divisions, periodic roots for solvers
 <a href="https://github.com/asc-community/AngouriMathSite">Site's repo</a> &middot; 
 <a href="https://iconify.design/icon-sets/octicon/" target="_blank">Octicons</a> &middot; 
 <a href="https://github.com/asc-community/AngouriMathSite#transparency">Transparency</a> &middot; 
-7488 pages online
+7524 pages online
 </div>
 </body>
 
