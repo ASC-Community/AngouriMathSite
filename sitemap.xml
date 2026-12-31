@@ -4329,6 +4329,7 @@
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra/ConstantsThatRound/Context.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra/ConstantsThatRound/DigitsFor.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra/ConstantsThatRound/MostDigits.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra/ConstantsThatRound/MostDigitsOfAConstant.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra/ConstantsThatRound/OrdersBelowOne.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra/ConstantsThatRound/OrdersFromTheNumberItRoundsTo.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath.Functions.Algebra/CubeRootLogarithmAnsatz.html</loc></url>
@@ -7040,6 +7041,7 @@
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/IsNaN.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/IsNotShownApart.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/IsOfExactNumbers.html</loc></url>
+  <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/IsOnlyTooLarge.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/IsPastTheEnclosure.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/IsPolynomialShaped.html</loc></url>
   <url><loc>https://am.angouri.org/docs/AngouriMath/Entity/IsPositiveBetweenItsBreaks.html</loc></url>
