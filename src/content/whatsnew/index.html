@@ -34,7 +34,23 @@ THIS IS A TEMPLATE {
 
 -->
 
-<details open><summary><strong>2.11.12</strong></summary>
+<details open><summary><strong>2.11.13</strong></summary>
+<p>
+    Wrong answers about numbers that no decimal of the library can hold:
+</p>
+<ul>
+    <li>the limit of <code>(1 + 10^(-990))^t</code> for <code>t</code> to <code>+oo</code> was 1, and is <code>+oo</code>; with a constant that 10,000 digits do not tell from 1 or 0, the limit is left as written;</li>
+    <li><code>integral(e^x, x, 0, 10^12)</code>, simplified, was <code>+oo</code>, and is <code>e^1000000000000 - 1</code>.</li>
+</ul>
+<p>
+    All changed answers are in
+    <a href="https://github.com/asc-community/AngouriMath/blob/v2.11.13/BREAKING-CHANGES.md">BREAKING-CHANGES.md</a>,
+    and the full notes are on
+    <a href="https://github.com/asc-community/AngouriMath/releases/tag/v2.11.13">the 2.11.13 release</a>.
+</p>
+</details>
+
+<details><summary><strong>2.11.12</strong></summary>
 <p>
     Two kinds of wrong answers fixed, and nothing else:
 </p>
