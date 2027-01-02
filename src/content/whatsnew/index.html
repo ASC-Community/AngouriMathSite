@@ -34,7 +34,25 @@ THIS IS A TEMPLATE {
 
 -->
 
-<details open><summary><strong>2.11.13</strong></summary>
+<details open><summary><strong>2.11.14</strong></summary>
+<p>
+    Wrong answers of the equation solver and of the MCP server:
+</p>
+<ul>
+    <li>over the real numbers a system lost solutions: <code>sqrt(x*y) = 0; x + y = 4</code> had (4, 0) alone, and has (0, 4) too;</li>
+    <li><code>cos(x/x^2) = 1</code> had no roots, and has <code>1/(2 pi n)</code> for every whole <code>n</code> but 0;</li>
+    <li>over the real numbers <code>floor(x) = x</code> was the whole numbers from -10 to 10, and is left unsolved;</li>
+    <li>the MCP server called <code>abs(x - 10)</code> and <code>10 - x</code> equal; now it calls equal only what was shown to be, and names a point where two expressions differ.</li>
+</ul>
+<p>
+    All changed answers are in
+    <a href="https://github.com/asc-community/AngouriMath/blob/v2.11.14/BREAKING-CHANGES.md">BREAKING-CHANGES.md</a>,
+    and the full notes are on
+    <a href="https://github.com/asc-community/AngouriMath/releases/tag/v2.11.14">the 2.11.14 release</a>.
+</p>
+</details>
+
+<details><summary><strong>2.11.13</strong></summary>
 <p>
     Wrong answers about numbers that no decimal of the library can hold:
 </p>
